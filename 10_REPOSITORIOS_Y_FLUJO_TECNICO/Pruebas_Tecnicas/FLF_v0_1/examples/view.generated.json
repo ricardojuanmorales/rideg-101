@@ -1,0 +1,40 @@
+{
+  "id": "demo-view",
+  "version": "1",
+  "index": {
+    "id": "root",
+    "version": "1"
+  },
+  "principal": "reader",
+  "operation": "publish",
+  "purpose": "demo",
+  "asOf": "2026-12-13",
+  "ruleVersion": "explicit-v0.1",
+  "inputs": [
+    {
+      "id": "a",
+      "version": "1"
+    },
+    {
+      "id": "b",
+      "version": "1"
+    },
+    {
+      "id": "child",
+      "version": "1"
+    },
+    {
+      "id": "doc",
+      "version": "1"
+    },
+    {
+      "id": "rel",
+      "version": "1"
+    },
+    {
+      "id": "root",
+      "version": "1"
+    }
+  ],
+  "digest": "56b9287247fef69d9a3f573efa15994785d11678d38498402779a37273386b4c"
+}

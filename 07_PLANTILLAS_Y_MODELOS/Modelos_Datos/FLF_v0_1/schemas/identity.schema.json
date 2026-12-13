@@ -1,0 +1,86 @@
+{
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9._:-]*$"
+    },
+    "version": {
+      "type": "string",
+      "minLength": 1
+    },
+    "policy": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9._:-]*$"
+    },
+    "type": {
+      "enum": [
+        "person",
+        "institution",
+        "network",
+        "work",
+        "project",
+        "concept",
+        "curriculum"
+      ]
+    },
+    "label": {
+      "type": "string",
+      "minLength": 1
+    },
+    "primaryFunction": {
+      "type": "string",
+      "minLength": 1
+    },
+    "provenance": {
+      "type": "string",
+      "minLength": 1
+    },
+    "externalIds": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "scheme": {
+            "type": "string",
+            "minLength": 1
+          },
+          "value": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "required": [
+          "scheme",
+          "value"
+        ],
+        "additionalProperties": false
+      },
+      "uniqueItems": true
+    },
+    "verification": {
+      "enum": [
+        "self_declared",
+        "unverified",
+        "verified",
+        "disputed"
+      ]
+    }
+  },
+  "required": [
+    "id",
+    "version",
+    "policy",
+    "type",
+    "label",
+    "primaryFunction",
+    "provenance",
+    "externalIds",
+    "verification"
+  ],
+  "additionalProperties": false,
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "FLF identity v0.1"
+}

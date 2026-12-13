@@ -1,0 +1,14 @@
+test_closed_invocation (__main__.Tests.test_closed_invocation) ... ok
+test_closed_item (__main__.Tests.test_closed_item) ... ok
+test_person_not_v5 (__main__.Tests.test_person_not_v5) ... ok
+test_separate_flF_record (__main__.Tests.test_separate_flF_record) ... ok
+test_v5_invocation (__main__.Tests.test_v5_invocation) ... ok
+test_v5_item (__main__.Tests.test_v5_item) ... ok
+test_view_not_invocation (__main__.Tests.test_view_not_invocation) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.001s
+
+OK
+
+Alcance: coexistencia y rechazo cruzado de esquemas cerrados; no integración runtime ni adaptador de producción. Baseline verificada byte a byte mediante Git blob SHA-1.

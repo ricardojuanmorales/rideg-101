@@ -1,0 +1,53 @@
+{
+  "type": "object",
+  "properties": {
+    "schemaVersion": {
+      "const": "0.1"
+    },
+    "status": {
+      "const": "candidate"
+    },
+    "invariants": {
+      "type": "array",
+      "items": {
+        "enum": [
+          "A1",
+          "A2",
+          "A3",
+          "A4",
+          "A5",
+          "B1",
+          "B2",
+          "B3",
+          "B4",
+          "B5",
+          "C1",
+          "C2",
+          "C3",
+          "C4",
+          "C5",
+          "C6",
+          "D1",
+          "D2",
+          "D3",
+          "D4",
+          "D5",
+          "D6"
+        ]
+      },
+      "uniqueItems": true
+    },
+    "precedence": {
+      "const": "approved_V5_first"
+    }
+  },
+  "required": [
+    "schemaVersion",
+    "status",
+    "invariants",
+    "precedence"
+  ],
+  "additionalProperties": false,
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "FLF rector v0.1"
+}
