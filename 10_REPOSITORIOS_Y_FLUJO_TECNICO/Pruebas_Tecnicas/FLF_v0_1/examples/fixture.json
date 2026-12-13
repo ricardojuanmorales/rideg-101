@@ -1,0 +1,196 @@
+{
+  "rector": [
+    {
+      "schemaVersion": "0.1",
+      "status": "candidate",
+      "invariants": [
+        "A1",
+        "A2",
+        "A3",
+        "A4",
+        "A5",
+        "B1",
+        "B2",
+        "B3",
+        "B4",
+        "B5",
+        "C1",
+        "C2",
+        "C3",
+        "C4",
+        "C5",
+        "C6",
+        "D1",
+        "D2",
+        "D3",
+        "D4",
+        "D5",
+        "D6"
+      ],
+      "precedence": "approved_V5_first"
+    }
+  ],
+  "identity": [
+    {
+      "id": "a",
+      "version": "1",
+      "policy": "public",
+      "type": "person",
+      "label": "Synthetic a",
+      "primaryFunction": "academic identity",
+      "provenance": "synthetic fixture",
+      "externalIds": [],
+      "verification": "unverified"
+    },
+    {
+      "id": "b",
+      "version": "1",
+      "policy": "public",
+      "type": "person",
+      "label": "Synthetic b",
+      "primaryFunction": "academic identity",
+      "provenance": "synthetic fixture",
+      "externalIds": [],
+      "verification": "unverified"
+    },
+    {
+      "id": "hidden",
+      "version": "1",
+      "policy": "private",
+      "type": "person",
+      "label": "Synthetic hidden",
+      "primaryFunction": "academic identity",
+      "provenance": "synthetic fixture",
+      "externalIds": [],
+      "verification": "unverified"
+    }
+  ],
+  "document": [
+    {
+      "id": "doc",
+      "version": "1",
+      "policy": "public",
+      "label": "Synthetic source",
+      "primaryFunction": "evidence",
+      "provenance": "synthetic fixture",
+      "canonicalReference": "synthetic/source.md",
+      "custody": "public_authorized",
+      "sha256": "b2c70bba7bf0ef43959341e03b923efd23fed1a0b3ed1895736736d88a5b39b0",
+      "lifecycle": "active",
+      "verification": "unverified",
+      "diffusion": "authorized",
+      "integration": "candidate"
+    }
+  ],
+  "relation": [
+    {
+      "id": "rel",
+      "version": "1",
+      "policy": "public",
+      "subject": {
+        "id": "a",
+        "version": "1"
+      },
+      "predicate": "participates_in",
+      "object": {
+        "id": "b",
+        "version": "1"
+      },
+      "evidence": {
+        "id": "doc",
+        "version": "1"
+      },
+      "fragment": "synthetic paragraph 1",
+      "validFrom": "2020-01-01",
+      "validTo": "2021-01-01",
+      "verification": "unverified",
+      "kind": "claim"
+    }
+  ],
+  "index": [
+    {
+      "id": "root",
+      "version": "1",
+      "policy": "public",
+      "label": "root",
+      "purpose": "demo",
+      "members": [
+        {
+          "id": "a",
+          "version": "1"
+        },
+        {
+          "id": "doc",
+          "version": "1"
+        },
+        {
+          "id": "rel",
+          "version": "1"
+        },
+        {
+          "id": "hidden",
+          "version": "1"
+        }
+      ],
+      "federations": [
+        {
+          "id": "child",
+          "version": "1"
+        }
+      ],
+      "selection": "explicit"
+    },
+    {
+      "id": "child",
+      "version": "1",
+      "policy": "public",
+      "label": "child",
+      "purpose": "demo",
+      "members": [
+        {
+          "id": "b",
+          "version": "1"
+        },
+        {
+          "id": "doc",
+          "version": "1"
+        }
+      ],
+      "federations": [
+        {
+          "id": "root",
+          "version": "1"
+        }
+      ],
+      "selection": "explicit"
+    }
+  ],
+  "security": [
+    {
+      "id": "public",
+      "version": "1",
+      "classification": "public_authorized",
+      "defaultAccess": "deny",
+      "grants": [
+        {
+          "principal": "reader",
+          "operation": "publish",
+          "purpose": "demo",
+          "authorization": "SYNTHETIC-ONLY",
+          "validFrom": "2026-01-01",
+          "validTo": "2026-12-31"
+        }
+      ],
+      "retention": "synthetic demo"
+    },
+    {
+      "id": "private",
+      "version": "1",
+      "classification": "private",
+      "defaultAccess": "deny",
+      "grants": [],
+      "retention": "synthetic demo"
+    }
+  ],
+  "view": []
+}

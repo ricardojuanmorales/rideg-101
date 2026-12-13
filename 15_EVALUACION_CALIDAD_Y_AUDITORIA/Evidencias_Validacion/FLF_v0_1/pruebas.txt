@@ -1,0 +1,20 @@
+test_ai_separate (__main__.Tests.test_ai_separate) ... ok
+test_cycle_dedup (__main__.Tests.test_cycle_dedup) ... ok
+test_dangling (__main__.Tests.test_dangling) ... ok
+test_default_deny (__main__.Tests.test_default_deny) ... ok
+test_duplicate (__main__.Tests.test_duplicate) ... ok
+test_expiry (__main__.Tests.test_expiry) ... ok
+test_move (__main__.Tests.test_move) ... ok
+test_no_publication (__main__.Tests.test_no_publication) ... ok
+test_private (__main__.Tests.test_private) ... ok
+test_relation_privacy (__main__.Tests.test_relation_privacy) ... ok
+test_reproducible (__main__.Tests.test_reproducible) ... ok
+test_revoke (__main__.Tests.test_revoke) ... ok
+test_schemas (__main__.Tests.test_schemas) ... ok
+test_source_hash (__main__.Tests.test_source_hash) ... ok
+test_temporal (__main__.Tests.test_temporal) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 0.586s
+
+OK

@@ -1,0 +1,87 @@
+{
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9._:-]*$"
+    },
+    "version": {
+      "type": "string",
+      "minLength": 1
+    },
+    "classification": {
+      "enum": [
+        "private",
+        "restricted",
+        "public_authorized",
+        "non_transferable"
+      ]
+    },
+    "defaultAccess": {
+      "const": "deny"
+    },
+    "grants": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "principal": {
+            "type": "string",
+            "minLength": 1
+          },
+          "operation": {
+            "enum": [
+              "read",
+              "publish",
+              "ai_process"
+            ]
+          },
+          "purpose": {
+            "type": "string",
+            "minLength": 1
+          },
+          "authorization": {
+            "type": "string",
+            "minLength": 1
+          },
+          "validFrom": {
+            "type": "string",
+            "minLength": 1,
+            "format": "date"
+          },
+          "validTo": {
+            "type": "string",
+            "minLength": 1,
+            "format": "date"
+          }
+        },
+        "required": [
+          "principal",
+          "operation",
+          "purpose",
+          "authorization",
+          "validFrom",
+          "validTo"
+        ],
+        "additionalProperties": false
+      },
+      "uniqueItems": true
+    },
+    "retention": {
+      "type": "string",
+      "minLength": 1
+    }
+  },
+  "required": [
+    "id",
+    "version",
+    "classification",
+    "defaultAccess",
+    "grants",
+    "retention"
+  ],
+  "additionalProperties": false,
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "FLF security v0.1"
+}

@@ -1,0 +1,9 @@
+# Reproduce original layout in a temporary directory; run from repository root or provide root.
+import pathlib, tempfile, shutil, subprocess, sys
+root=pathlib.Path(sys.argv[1] if len(sys.argv)>1 else '.').resolve()
+paths = {'README.md': '10_REPOSITORIOS_Y_FLUJO_TECNICO/Pruebas_Tecnicas/FLF_v0_1/README.md', 'examples/fixture.json': '10_REPOSITORIOS_Y_FLUJO_TECNICO/Pruebas_Tecnicas/FLF_v0_1/examples/fixture.json', 'examples/source.md': '10_REPOSITORIOS_Y_FLUJO_TECNICO/Pruebas_Tecnicas/FLF_v0_1/examples/source.md', 'examples/view.generated.json': '10_REPOSITORIOS_Y_FLUJO_TECNICO/Pruebas_Tecnicas/FLF_v0_1/examples/view.generated.json', 'pruebas.txt': '15_EVALUACION_CALIDAD_Y_AUDITORIA/Evidencias_Validacion/FLF_v0_1/pruebas.txt', 'requirements.txt': '10_REPOSITORIOS_Y_FLUJO_TECNICO/Pruebas_Tecnicas/FLF_v0_1/requirements.txt', 'schemas/document.schema.json': '07_PLANTILLAS_Y_MODELOS/Modelos_Datos/FLF_v0_1/schemas/document.schema.json', 'schemas/identity.schema.json': '07_PLANTILLAS_Y_MODELOS/Modelos_Datos/FLF_v0_1/schemas/identity.schema.json', 'schemas/index.schema.json': '07_PLANTILLAS_Y_MODELOS/Modelos_Datos/FLF_v0_1/schemas/index.schema.json', 'schemas/rector.schema.json': '07_PLANTILLAS_Y_MODELOS/Modelos_Datos/FLF_v0_1/schemas/rector.schema.json', 'schemas/relation.schema.json': '07_PLANTILLAS_Y_MODELOS/Modelos_Datos/FLF_v0_1/schemas/relation.schema.json', 'schemas/security.schema.json': '07_PLANTILLAS_Y_MODELOS/Modelos_Datos/FLF_v0_1/schemas/security.schema.json', 'schemas/view.schema.json': '07_PLANTILLAS_Y_MODELOS/Modelos_Datos/FLF_v0_1/schemas/view.schema.json', 'validate.py': '10_REPOSITORIOS_Y_FLUJO_TECNICO/Pruebas_Tecnicas/FLF_v0_1/validate.py'}
+with tempfile.TemporaryDirectory() as d:
+ p=pathlib.Path(d)
+ for rel, dest in paths.items():
+  t=p/rel; t.parent.mkdir(parents=True,exist_ok=True); shutil.copyfile(root/dest,t)
+ subprocess.run([sys.executable,str(p/'validate.py')],check=True)

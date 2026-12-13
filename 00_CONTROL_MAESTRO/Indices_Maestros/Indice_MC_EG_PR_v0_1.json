@@ -1,0 +1,233 @@
+{
+  "version": "0.1",
+  "status": "candidate_not_published",
+  "label": "Modelos Curriculares para la Educación General en Puerto Rico",
+  "alias": "MC-EG-PR",
+  "aliasStatus": "provisional",
+  "baseCommit": "7bf04c26e2501e7b82f93332714793eb0f3b621b",
+  "selection": "explicit",
+  "access": "not_authorized_for_publication",
+  "members": [
+    {
+      "path": "00_CONTROL_MAESTRO/Tablas_Ubicacion_Documental/Trazabilidad_Normativa_y_Continuidad_v0_1.md",
+      "sha256": "f0db9b30dbde389798ce8b71b0f8e3744e1f79cd9c81ddf2c952e72c5b549416",
+      "status": "AHE 2026-12-13; publicación pendiente"
+    },
+    {
+      "path": "00_CONTROL_MAESTRO/Mapas_Repositorio/Mapa_Estructural_MC_EG_PR_v0_1.md",
+      "sha256": "704d560d88e5975790075e075d96eac6e190b8a193c98dadc47bed2b419736b1",
+      "status": "AHE 2026-12-13; publicación pendiente"
+    },
+    {
+      "path": "02_ARQUITECTURA_CONCEPTUAL/Arquitecturas_Referencia/Protocolo_Federacion_Logica_Fractal_v0_1.md",
+      "sha256": "528d16da2aa33e4556441ae46188837985da437a9a0e44d296cd172c3824a735",
+      "status": "AHE 2026-12-13; publicación pendiente"
+    },
+    {
+      "path": "10_REPOSITORIOS_Y_FLUJO_TECNICO/Pruebas_Tecnicas/FLF_v0_1/README.md",
+      "sha256": "f74c08410ac4dc21e10329722f0e1386628fa6564935af0e62e5315265574590",
+      "status": "AHE técnica pendiente"
+    },
+    {
+      "path": "10_REPOSITORIOS_Y_FLUJO_TECNICO/Pruebas_Tecnicas/FLF_v0_1/examples/fixture.json",
+      "sha256": "4587e5e3b527f1426d837afdc095d2959b1cb95a007d4906ebde41c6cc63a8f2",
+      "status": "AHE técnica pendiente"
+    },
+    {
+      "path": "10_REPOSITORIOS_Y_FLUJO_TECNICO/Pruebas_Tecnicas/FLF_v0_1/examples/source.md",
+      "sha256": "b2c70bba7bf0ef43959341e03b923efd23fed1a0b3ed1895736736d88a5b39b0",
+      "status": "AHE técnica pendiente"
+    },
+    {
+      "path": "10_REPOSITORIOS_Y_FLUJO_TECNICO/Pruebas_Tecnicas/FLF_v0_1/examples/view.generated.json",
+      "sha256": "32f4a023015414a5c05232af9370ea11db04646658f0265a4dab225987acbf53",
+      "status": "AHE técnica pendiente"
+    },
+    {
+      "path": "15_EVALUACION_CALIDAD_Y_AUDITORIA/Evidencias_Validacion/FLF_v0_1/pruebas.txt",
+      "sha256": "bcae54fe699b0076360594f4368bdce43a2b43d9dd70040ae882b4d3cb443c26",
+      "status": "AHE técnica pendiente"
+    },
+    {
+      "path": "10_REPOSITORIOS_Y_FLUJO_TECNICO/Pruebas_Tecnicas/FLF_v0_1/requirements.txt",
+      "sha256": "756cc9e506ae4ee1a6f6c0507088b5cfc0dc8ba350fb2d2d46f1ffa72033adb6",
+      "status": "AHE técnica pendiente"
+    },
+    {
+      "path": "07_PLANTILLAS_Y_MODELOS/Modelos_Datos/FLF_v0_1/schemas/document.schema.json",
+      "sha256": "f38d4b1e36e3077348d24a4309dbce1d1972007d64262485d019dbde5267267a",
+      "status": "AHE técnica pendiente"
+    },
+    {
+      "path": "07_PLANTILLAS_Y_MODELOS/Modelos_Datos/FLF_v0_1/schemas/identity.schema.json",
+      "sha256": "66288361162d99966d3da0a9b1fcdb574684148ab72ef09aa2033997994a4e69",
+      "status": "AHE técnica pendiente"
+    },
+    {
+      "path": "07_PLANTILLAS_Y_MODELOS/Modelos_Datos/FLF_v0_1/schemas/index.schema.json",
+      "sha256": "f4b78ae5b4cd36c5d1faa5f5ca17f00962db66f4eebb12287db6fc6de1a0049a",
+      "status": "AHE técnica pendiente"
+    },
+    {
+      "path": "07_PLANTILLAS_Y_MODELOS/Modelos_Datos/FLF_v0_1/schemas/rector.schema.json",
+      "sha256": "da780bc9855f6c873fe723d8715f43b501f8c6d825276f111d1bd3152fe16801",
+      "status": "AHE técnica pendiente"
+    },
+    {
+      "path": "07_PLANTILLAS_Y_MODELOS/Modelos_Datos/FLF_v0_1/schemas/relation.schema.json",
+      "sha256": "30e8a9d109b2f4956c990cecc365fe8a58eec9f3298da2d9c226d8f7cff3ae75",
+      "status": "AHE técnica pendiente"
+    },
+    {
+      "path": "07_PLANTILLAS_Y_MODELOS/Modelos_Datos/FLF_v0_1/schemas/security.schema.json",
+      "sha256": "c788cd7343f2cc68578cade57ba3205fa39993f8d9869ca23929820fbf52f2ff",
+      "status": "AHE técnica pendiente"
+    },
+    {
+      "path": "07_PLANTILLAS_Y_MODELOS/Modelos_Datos/FLF_v0_1/schemas/view.schema.json",
+      "sha256": "17f9b06cded0ed32acb0b7ba968d4024c8fc3902a824f64563b78aa07e45ee65",
+      "status": "AHE técnica pendiente"
+    },
+    {
+      "path": "10_REPOSITORIOS_Y_FLUJO_TECNICO/Pruebas_Tecnicas/FLF_v0_1/validate.py",
+      "sha256": "22d0996084ec3f1a21ba7c42c62fe560892d170c2e7be15dd643a74f037c481c",
+      "status": "AHE técnica pendiente"
+    },
+    {
+      "path": "03_METODOLOGIA_Y_FLUJO_DE_TRABAJO/Protocolos_Trabajo_Humano_IA/01_Protocolo_Identidad_Investigador_v0_1.md",
+      "sha256": "ba7f5213b334a8d3d07b19f2bc916a9a81f648b91aba11fb0b8f8009876e7622",
+      "status": "AHE 2026-12-13; publicación pendiente"
+    },
+    {
+      "path": "07_PLANTILLAS_Y_MODELOS/Plantillas_Documentos/02_Plantilla_Expediente_Investigador_v0_1.md",
+      "sha256": "eed32a4479f8aa7f09a2f877ebd7559d82783424c9a7cd7f4c7738ec4d80cc95",
+      "status": "AHE 2026-12-13; publicación pendiente"
+    },
+    {
+      "path": "21_WIKI_DOCUMENTACION_HUMANA/Guias_Investigador_Transdisciplinario/03_Guia_Usuario_v0_1.md",
+      "sha256": "fff74e171c9ad6238fadd87d88b47712269a94915fffa70140bd86023c118a8d",
+      "status": "AHE 2026-12-13; publicación pendiente"
+    },
+    {
+      "path": "18_DOCUMENTACION_ACTIVA/Prompts_Activacion/04_Prompt_Activacion_v0_1.md",
+      "sha256": "4af96543edccecc5a0066f45e79ad86713282ed29d22c4be7c81ec373b681873",
+      "status": "AHE 2026-12-13; publicación pendiente"
+    }
+  ],
+  "externalRepositoryReferences": [
+    {
+      "path": "00_CONTROL_MAESTRO/Reglas_Colocacion_Documental/2026-10-06_Regla_Macroestructura_00_21_99_Activacion_Proporcional_V5_1_0.md",
+      "commit": "7bf04c26e2501e7b82f93332714793eb0f3b621b",
+      "url": "https://github.com/ricardojuanmorales/rideg-101/blob/7bf04c26e2501e7b82f93332714793eb0f3b621b/00_CONTROL_MAESTRO/Reglas_Colocacion_Documental/2026-10-06_Regla_Macroestructura_00_21_99_Activacion_Proporcional_V5_1_0.md"
+    },
+    {
+      "path": "00_CONTROL_MAESTRO/Reglas_Colocacion_Documental/2026-09-22_Regla_Residencia_Semantica_Ciclo_Vida_Documental_v0_1.md",
+      "commit": "7bf04c26e2501e7b82f93332714793eb0f3b621b",
+      "url": "https://github.com/ricardojuanmorales/rideg-101/blob/7bf04c26e2501e7b82f93332714793eb0f3b621b/00_CONTROL_MAESTRO/Reglas_Colocacion_Documental/2026-09-22_Regla_Residencia_Semantica_Ciclo_Vida_Documental_v0_1.md"
+    },
+    {
+      "path": "00_CONTROL_MAESTRO/Reglas_Colocacion_Documental/2026-06-05_Protocolo_Manejo_Carpetas_Subcarpetas_Colocacion_Documental_Framework_Generico_V4_1_1_v0_2.md",
+      "commit": "7bf04c26e2501e7b82f93332714793eb0f3b621b",
+      "url": "https://github.com/ricardojuanmorales/rideg-101/blob/7bf04c26e2501e7b82f93332714793eb0f3b621b/00_CONTROL_MAESTRO/Reglas_Colocacion_Documental/2026-06-05_Protocolo_Manejo_Carpetas_Subcarpetas_Colocacion_Documental_Framework_Generico_V4_1_1_v0_2.md"
+    },
+    {
+      "path": "00_CONTROL_MAESTRO/Reglas_Colocacion_Documental/2026-06-05_Protocolo_Convenciones_Canonicas_Espejos_Logicos_Transferencia_Reversible_Fase_2_PH_IT_AT_v0_3.md",
+      "commit": "7bf04c26e2501e7b82f93332714793eb0f3b621b",
+      "url": "https://github.com/ricardojuanmorales/rideg-101/blob/7bf04c26e2501e7b82f93332714793eb0f3b621b/00_CONTROL_MAESTRO/Reglas_Colocacion_Documental/2026-06-05_Protocolo_Convenciones_Canonicas_Espejos_Logicos_Transferencia_Reversible_Fase_2_PH_IT_AT_v0_3.md"
+    },
+    {
+      "path": "02_ARQUITECTURA_CONCEPTUAL/Arquitecturas_Referencia/2026-11-15_Arquitectura_Federada_Policentrica_Longitudinal_RIDEG101_v1_0.md",
+      "commit": "7bf04c26e2501e7b82f93332714793eb0f3b621b",
+      "url": "https://github.com/ricardojuanmorales/rideg-101/blob/7bf04c26e2501e7b82f93332714793eb0f3b621b/02_ARQUITECTURA_CONCEPTUAL/Arquitecturas_Referencia/2026-11-15_Arquitectura_Federada_Policentrica_Longitudinal_RIDEG101_v1_0.md"
+    },
+    {
+      "path": "13_INVESTIGACION_Y_EVIDENCIA/2026-10-05_Contrato_Base_Conocimiento_Comun_V5_v1_0.md",
+      "commit": "7bf04c26e2501e7b82f93332714793eb0f3b621b",
+      "url": "https://github.com/ricardojuanmorales/rideg-101/blob/7bf04c26e2501e7b82f93332714793eb0f3b621b/13_INVESTIGACION_Y_EVIDENCIA/2026-10-05_Contrato_Base_Conocimiento_Comun_V5_v1_0.md"
+    },
+    {
+      "path": "03_METODOLOGIA_Y_FLUJO_DE_TRABAJO/Protocolos_Trabajo_Humano_IA/2026-10-05_Contrato_Invocacion_PH_IT_AT_Conocimiento_Comun_V5_v1_0.md",
+      "commit": "7bf04c26e2501e7b82f93332714793eb0f3b621b",
+      "url": "https://github.com/ricardojuanmorales/rideg-101/blob/7bf04c26e2501e7b82f93332714793eb0f3b621b/03_METODOLOGIA_Y_FLUJO_DE_TRABAJO/Protocolos_Trabajo_Humano_IA/2026-10-05_Contrato_Invocacion_PH_IT_AT_Conocimiento_Comun_V5_v1_0.md"
+    },
+    {
+      "path": "00_CONTROL_MAESTRO/Indices_Maestros/2026-09-22_Indice_Federado_Base_Conocimiento_PH_IT_AT_PreFase2_v0_1.md",
+      "commit": "7bf04c26e2501e7b82f93332714793eb0f3b621b",
+      "url": "https://github.com/ricardojuanmorales/rideg-101/blob/7bf04c26e2501e7b82f93332714793eb0f3b621b/00_CONTROL_MAESTRO/Indices_Maestros/2026-09-22_Indice_Federado_Base_Conocimiento_PH_IT_AT_PreFase2_v0_1.md"
+    },
+    {
+      "path": "apps/framework-v5/src/schemas/common-knowledge-item.schema.json",
+      "commit": "7bf04c26e2501e7b82f93332714793eb0f3b621b",
+      "url": "https://github.com/ricardojuanmorales/rideg-101/blob/7bf04c26e2501e7b82f93332714793eb0f3b621b/apps/framework-v5/src/schemas/common-knowledge-item.schema.json"
+    },
+    {
+      "path": "apps/framework-v5/src/schemas/knowledge-invocation.schema.json",
+      "commit": "7bf04c26e2501e7b82f93332714793eb0f3b621b",
+      "url": "https://github.com/ricardojuanmorales/rideg-101/blob/7bf04c26e2501e7b82f93332714793eb0f3b621b/apps/framework-v5/src/schemas/knowledge-invocation.schema.json"
+    },
+    {
+      "path": "apps/framework-v5/src/knowledge/federated-index.ts",
+      "commit": "7bf04c26e2501e7b82f93332714793eb0f3b621b",
+      "url": "https://github.com/ricardojuanmorales/rideg-101/blob/7bf04c26e2501e7b82f93332714793eb0f3b621b/apps/framework-v5/src/knowledge/federated-index.ts"
+    },
+    {
+      "path": "10_REPOSITORIOS_Y_FLUJO_TECNICO/Git_GitHub/2026-10-20_Contrato_Cotejo_Local_First_Repo_FW53_v0.5.3.md",
+      "commit": "7bf04c26e2501e7b82f93332714793eb0f3b621b",
+      "url": "https://github.com/ricardojuanmorales/rideg-101/blob/7bf04c26e2501e7b82f93332714793eb0f3b621b/10_REPOSITORIOS_Y_FLUJO_TECNICO/Git_GitHub/2026-10-20_Contrato_Cotejo_Local_First_Repo_FW53_v0.5.3.md"
+    },
+    {
+      "path": "16_SEGURIDAD_PRIVACIDAD_Y_DATOS/Evaluacion_Riesgos_Tecnicos/2026-06-05_Mapa_Seguridad_Longitudinal_Fase_2_PH_IT_AT_v0_1.md",
+      "commit": "7bf04c26e2501e7b82f93332714793eb0f3b621b",
+      "url": "https://github.com/ricardojuanmorales/rideg-101/blob/7bf04c26e2501e7b82f93332714793eb0f3b621b/16_SEGURIDAD_PRIVACIDAD_Y_DATOS/Evaluacion_Riesgos_Tecnicos/2026-06-05_Mapa_Seguridad_Longitudinal_Fase_2_PH_IT_AT_v0_1.md"
+    },
+    {
+      "path": "05_COMPETENCIAS_Y_PERFILES/Investigador_Transdisciplinario/Perfil_Operativo_v1_0_0/Gobernanza_Perfil/2026-09-11_Matriz_Seguridad_Etica_Responsabilidad_Epistemologica_IT_v0_1.md",
+      "commit": "7bf04c26e2501e7b82f93332714793eb0f3b621b",
+      "url": "https://github.com/ricardojuanmorales/rideg-101/blob/7bf04c26e2501e7b82f93332714793eb0f3b621b/05_COMPETENCIAS_Y_PERFILES/Investigador_Transdisciplinario/Perfil_Operativo_v1_0_0/Gobernanza_Perfil/2026-09-11_Matriz_Seguridad_Etica_Responsabilidad_Epistemologica_IT_v0_1.md"
+    },
+    {
+      "path": "13_INVESTIGACION_Y_EVIDENCIA/RIDEG_101_Acopio/CATALOGO_MEMORIAS_PORTAL_RIDEG.csv",
+      "commit": "7bf04c26e2501e7b82f93332714793eb0f3b621b",
+      "url": "https://github.com/ricardojuanmorales/rideg-101/blob/7bf04c26e2501e7b82f93332714793eb0f3b621b/13_INVESTIGACION_Y_EVIDENCIA/RIDEG_101_Acopio/CATALOGO_MEMORIAS_PORTAL_RIDEG.csv"
+    },
+    {
+      "path": "13_INVESTIGACION_Y_EVIDENCIA/RIDEG_101_Acopio/INSTITUCIONES_RIDEG.csv",
+      "commit": "7bf04c26e2501e7b82f93332714793eb0f3b621b",
+      "url": "https://github.com/ricardojuanmorales/rideg-101/blob/7bf04c26e2501e7b82f93332714793eb0f3b621b/13_INVESTIGACION_Y_EVIDENCIA/RIDEG_101_Acopio/INSTITUCIONES_RIDEG.csv"
+    },
+    {
+      "path": "13_INVESTIGACION_Y_EVIDENCIA/RIDEG_101_Acopio/INSTITUCIONES_SIMPOSIOS.csv",
+      "commit": "7bf04c26e2501e7b82f93332714793eb0f3b621b",
+      "url": "https://github.com/ricardojuanmorales/rideg-101/blob/7bf04c26e2501e7b82f93332714793eb0f3b621b/13_INVESTIGACION_Y_EVIDENCIA/RIDEG_101_Acopio/INSTITUCIONES_SIMPOSIOS.csv"
+    },
+    {
+      "path": "13_INVESTIGACION_Y_EVIDENCIA/RIDEG_101_Acopio/INVENTARIO_ACTAS_RIDEG_2010_2025.csv",
+      "commit": "7bf04c26e2501e7b82f93332714793eb0f3b621b",
+      "url": "https://github.com/ricardojuanmorales/rideg-101/blob/7bf04c26e2501e7b82f93332714793eb0f3b621b/13_INVESTIGACION_Y_EVIDENCIA/RIDEG_101_Acopio/INVENTARIO_ACTAS_RIDEG_2010_2025.csv"
+    },
+    {
+      "path": "13_INVESTIGACION_Y_EVIDENCIA/RIDEG_101_Acopio/INVENTARIO_FUENTES.md",
+      "commit": "7bf04c26e2501e7b82f93332714793eb0f3b621b",
+      "url": "https://github.com/ricardojuanmorales/rideg-101/blob/7bf04c26e2501e7b82f93332714793eb0f3b621b/13_INVESTIGACION_Y_EVIDENCIA/RIDEG_101_Acopio/INVENTARIO_FUENTES.md"
+    },
+    {
+      "path": "13_INVESTIGACION_Y_EVIDENCIA/RIDEG_101_Acopio/simposios_2010_2026.csv",
+      "commit": "7bf04c26e2501e7b82f93332714793eb0f3b621b",
+      "url": "https://github.com/ricardojuanmorales/rideg-101/blob/7bf04c26e2501e7b82f93332714793eb0f3b621b/13_INVESTIGACION_Y_EVIDENCIA/RIDEG_101_Acopio/simposios_2010_2026.csv"
+    }
+  ],
+  "networkReferences": [
+    {
+      "label": "REG-PR",
+      "url": "https://redestudiosgeneralespr.wordpress.com/",
+      "status": "conceptual incorporation approved; no affiliation or institutional endorsement asserted"
+    }
+  ],
+  "navigationNote": "Índice local de entrada candidato; no reemplaza índice PH-IT-AT. Integrar enlace desde navegación general tras AHE.",
+  "auditReferences": [
+    "15_EVALUACION_CALIDAD_Y_AUDITORIA/Evidencias_Validacion/Auditoria_F1_FLF_v0_1.md",
+    "15_EVALUACION_CALIDAD_Y_AUDITORIA/Evidencias_Validacion/FLF_v0_1/cotejo_V5.txt",
+    "18_DOCUMENTACION_ACTIVA/Registro_Decisiones/2026-12-13_AHE_FLF_v0_1.md",
+    "20_MANTENIMIENTO_Y_EVOLUCION/Deuda_Tecnica/Deuda_FLF_v0_1.md"
+  ]
+}

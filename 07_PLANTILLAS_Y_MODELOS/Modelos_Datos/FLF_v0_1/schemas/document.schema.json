@@ -1,0 +1,91 @@
+{
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9._:-]*$"
+    },
+    "version": {
+      "type": "string",
+      "minLength": 1
+    },
+    "policy": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9._:-]*$"
+    },
+    "label": {
+      "type": "string",
+      "minLength": 1
+    },
+    "primaryFunction": {
+      "type": "string",
+      "minLength": 1
+    },
+    "provenance": {
+      "type": "string",
+      "minLength": 1
+    },
+    "canonicalReference": {
+      "type": "string",
+      "minLength": 1
+    },
+    "custody": {
+      "enum": [
+        "public_authorized",
+        "restricted",
+        "local"
+      ]
+    },
+    "sha256": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "lifecycle": {
+      "enum": [
+        "active",
+        "superseded",
+        "archived"
+      ]
+    },
+    "verification": {
+      "enum": [
+        "unverified",
+        "verified",
+        "disputed"
+      ]
+    },
+    "diffusion": {
+      "enum": [
+        "not_authorized",
+        "authorized"
+      ]
+    },
+    "integration": {
+      "enum": [
+        "candidate",
+        "integrated"
+      ]
+    }
+  },
+  "required": [
+    "id",
+    "version",
+    "policy",
+    "label",
+    "primaryFunction",
+    "provenance",
+    "canonicalReference",
+    "custody",
+    "sha256",
+    "lifecycle",
+    "verification",
+    "diffusion",
+    "integration"
+  ],
+  "additionalProperties": false,
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "FLF document v0.1"
+}

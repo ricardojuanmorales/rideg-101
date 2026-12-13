@@ -1,0 +1,460 @@
+{
+  "rector": [
+    {
+      "schemaVersion": "0.1",
+      "status": "candidate",
+      "invariants": [
+        "A1",
+        "A2",
+        "A3",
+        "A4",
+        "A5",
+        "B1",
+        "B2",
+        "B3",
+        "B4",
+        "B5",
+        "C1",
+        "C2",
+        "C3",
+        "C4",
+        "C5",
+        "C6",
+        "D1",
+        "D2",
+        "D3",
+        "D4",
+        "D5",
+        "D6"
+      ],
+      "precedence": "approved_V5_first"
+    }
+  ],
+  "identity": [],
+  "document": [
+    {
+      "id": "candidate:flf-doc-01",
+      "version": "0.1",
+      "policy": "flf-f1-deny",
+      "label": "Trazabilidad_Normativa_y_Continuidad_v0_1.md",
+      "primaryFunction": "candidate documentation or technical artifact",
+      "provenance": "F.1 manifest",
+      "canonicalReference": "00_CONTROL_MAESTRO/Tablas_Ubicacion_Documental/Trazabilidad_Normativa_y_Continuidad_v0_1.md",
+      "custody": "restricted",
+      "sha256": "f0db9b30dbde389798ce8b71b0f8e3744e1f79cd9c81ddf2c952e72c5b549416",
+      "lifecycle": "active",
+      "verification": "unverified",
+      "diffusion": "not_authorized",
+      "integration": "candidate"
+    },
+    {
+      "id": "candidate:flf-doc-02",
+      "version": "0.1",
+      "policy": "flf-f1-deny",
+      "label": "Mapa_Estructural_MC_EG_PR_v0_1.md",
+      "primaryFunction": "candidate documentation or technical artifact",
+      "provenance": "F.1 manifest",
+      "canonicalReference": "00_CONTROL_MAESTRO/Mapas_Repositorio/Mapa_Estructural_MC_EG_PR_v0_1.md",
+      "custody": "restricted",
+      "sha256": "704d560d88e5975790075e075d96eac6e190b8a193c98dadc47bed2b419736b1",
+      "lifecycle": "active",
+      "verification": "unverified",
+      "diffusion": "not_authorized",
+      "integration": "candidate"
+    },
+    {
+      "id": "candidate:flf-doc-03",
+      "version": "0.1",
+      "policy": "flf-f1-deny",
+      "label": "Protocolo_Federacion_Logica_Fractal_v0_1.md",
+      "primaryFunction": "candidate documentation or technical artifact",
+      "provenance": "F.1 manifest",
+      "canonicalReference": "02_ARQUITECTURA_CONCEPTUAL/Arquitecturas_Referencia/Protocolo_Federacion_Logica_Fractal_v0_1.md",
+      "custody": "restricted",
+      "sha256": "528d16da2aa33e4556441ae46188837985da437a9a0e44d296cd172c3824a735",
+      "lifecycle": "active",
+      "verification": "unverified",
+      "diffusion": "not_authorized",
+      "integration": "candidate"
+    },
+    {
+      "id": "candidate:flf-doc-04",
+      "version": "0.1",
+      "policy": "flf-f1-deny",
+      "label": "README.md",
+      "primaryFunction": "candidate documentation or technical artifact",
+      "provenance": "F.1 manifest",
+      "canonicalReference": "10_REPOSITORIOS_Y_FLUJO_TECNICO/Pruebas_Tecnicas/FLF_v0_1/README.md",
+      "custody": "restricted",
+      "sha256": "f74c08410ac4dc21e10329722f0e1386628fa6564935af0e62e5315265574590",
+      "lifecycle": "active",
+      "verification": "unverified",
+      "diffusion": "not_authorized",
+      "integration": "candidate"
+    },
+    {
+      "id": "candidate:flf-doc-05",
+      "version": "0.1",
+      "policy": "flf-f1-deny",
+      "label": "fixture.json",
+      "primaryFunction": "candidate documentation or technical artifact",
+      "provenance": "F.1 manifest",
+      "canonicalReference": "10_REPOSITORIOS_Y_FLUJO_TECNICO/Pruebas_Tecnicas/FLF_v0_1/examples/fixture.json",
+      "custody": "restricted",
+      "sha256": "4587e5e3b527f1426d837afdc095d2959b1cb95a007d4906ebde41c6cc63a8f2",
+      "lifecycle": "active",
+      "verification": "unverified",
+      "diffusion": "not_authorized",
+      "integration": "candidate"
+    },
+    {
+      "id": "candidate:flf-doc-06",
+      "version": "0.1",
+      "policy": "flf-f1-deny",
+      "label": "source.md",
+      "primaryFunction": "candidate documentation or technical artifact",
+      "provenance": "F.1 manifest",
+      "canonicalReference": "10_REPOSITORIOS_Y_FLUJO_TECNICO/Pruebas_Tecnicas/FLF_v0_1/examples/source.md",
+      "custody": "restricted",
+      "sha256": "b2c70bba7bf0ef43959341e03b923efd23fed1a0b3ed1895736736d88a5b39b0",
+      "lifecycle": "active",
+      "verification": "unverified",
+      "diffusion": "not_authorized",
+      "integration": "candidate"
+    },
+    {
+      "id": "candidate:flf-doc-07",
+      "version": "0.1",
+      "policy": "flf-f1-deny",
+      "label": "view.generated.json",
+      "primaryFunction": "candidate documentation or technical artifact",
+      "provenance": "F.1 manifest",
+      "canonicalReference": "10_REPOSITORIOS_Y_FLUJO_TECNICO/Pruebas_Tecnicas/FLF_v0_1/examples/view.generated.json",
+      "custody": "restricted",
+      "sha256": "32f4a023015414a5c05232af9370ea11db04646658f0265a4dab225987acbf53",
+      "lifecycle": "active",
+      "verification": "unverified",
+      "diffusion": "not_authorized",
+      "integration": "candidate"
+    },
+    {
+      "id": "candidate:flf-doc-08",
+      "version": "0.1",
+      "policy": "flf-f1-deny",
+      "label": "pruebas.txt",
+      "primaryFunction": "candidate documentation or technical artifact",
+      "provenance": "F.1 manifest",
+      "canonicalReference": "15_EVALUACION_CALIDAD_Y_AUDITORIA/Evidencias_Validacion/FLF_v0_1/pruebas.txt",
+      "custody": "restricted",
+      "sha256": "bcae54fe699b0076360594f4368bdce43a2b43d9dd70040ae882b4d3cb443c26",
+      "lifecycle": "active",
+      "verification": "unverified",
+      "diffusion": "not_authorized",
+      "integration": "candidate"
+    },
+    {
+      "id": "candidate:flf-doc-09",
+      "version": "0.1",
+      "policy": "flf-f1-deny",
+      "label": "requirements.txt",
+      "primaryFunction": "candidate documentation or technical artifact",
+      "provenance": "F.1 manifest",
+      "canonicalReference": "10_REPOSITORIOS_Y_FLUJO_TECNICO/Pruebas_Tecnicas/FLF_v0_1/requirements.txt",
+      "custody": "restricted",
+      "sha256": "756cc9e506ae4ee1a6f6c0507088b5cfc0dc8ba350fb2d2d46f1ffa72033adb6",
+      "lifecycle": "active",
+      "verification": "unverified",
+      "diffusion": "not_authorized",
+      "integration": "candidate"
+    },
+    {
+      "id": "candidate:flf-doc-10",
+      "version": "0.1",
+      "policy": "flf-f1-deny",
+      "label": "document.schema.json",
+      "primaryFunction": "candidate documentation or technical artifact",
+      "provenance": "F.1 manifest",
+      "canonicalReference": "07_PLANTILLAS_Y_MODELOS/Modelos_Datos/FLF_v0_1/schemas/document.schema.json",
+      "custody": "restricted",
+      "sha256": "f38d4b1e36e3077348d24a4309dbce1d1972007d64262485d019dbde5267267a",
+      "lifecycle": "active",
+      "verification": "unverified",
+      "diffusion": "not_authorized",
+      "integration": "candidate"
+    },
+    {
+      "id": "candidate:flf-doc-11",
+      "version": "0.1",
+      "policy": "flf-f1-deny",
+      "label": "identity.schema.json",
+      "primaryFunction": "candidate documentation or technical artifact",
+      "provenance": "F.1 manifest",
+      "canonicalReference": "07_PLANTILLAS_Y_MODELOS/Modelos_Datos/FLF_v0_1/schemas/identity.schema.json",
+      "custody": "restricted",
+      "sha256": "66288361162d99966d3da0a9b1fcdb574684148ab72ef09aa2033997994a4e69",
+      "lifecycle": "active",
+      "verification": "unverified",
+      "diffusion": "not_authorized",
+      "integration": "candidate"
+    },
+    {
+      "id": "candidate:flf-doc-12",
+      "version": "0.1",
+      "policy": "flf-f1-deny",
+      "label": "index.schema.json",
+      "primaryFunction": "candidate documentation or technical artifact",
+      "provenance": "F.1 manifest",
+      "canonicalReference": "07_PLANTILLAS_Y_MODELOS/Modelos_Datos/FLF_v0_1/schemas/index.schema.json",
+      "custody": "restricted",
+      "sha256": "f4b78ae5b4cd36c5d1faa5f5ca17f00962db66f4eebb12287db6fc6de1a0049a",
+      "lifecycle": "active",
+      "verification": "unverified",
+      "diffusion": "not_authorized",
+      "integration": "candidate"
+    },
+    {
+      "id": "candidate:flf-doc-13",
+      "version": "0.1",
+      "policy": "flf-f1-deny",
+      "label": "rector.schema.json",
+      "primaryFunction": "candidate documentation or technical artifact",
+      "provenance": "F.1 manifest",
+      "canonicalReference": "07_PLANTILLAS_Y_MODELOS/Modelos_Datos/FLF_v0_1/schemas/rector.schema.json",
+      "custody": "restricted",
+      "sha256": "da780bc9855f6c873fe723d8715f43b501f8c6d825276f111d1bd3152fe16801",
+      "lifecycle": "active",
+      "verification": "unverified",
+      "diffusion": "not_authorized",
+      "integration": "candidate"
+    },
+    {
+      "id": "candidate:flf-doc-14",
+      "version": "0.1",
+      "policy": "flf-f1-deny",
+      "label": "relation.schema.json",
+      "primaryFunction": "candidate documentation or technical artifact",
+      "provenance": "F.1 manifest",
+      "canonicalReference": "07_PLANTILLAS_Y_MODELOS/Modelos_Datos/FLF_v0_1/schemas/relation.schema.json",
+      "custody": "restricted",
+      "sha256": "30e8a9d109b2f4956c990cecc365fe8a58eec9f3298da2d9c226d8f7cff3ae75",
+      "lifecycle": "active",
+      "verification": "unverified",
+      "diffusion": "not_authorized",
+      "integration": "candidate"
+    },
+    {
+      "id": "candidate:flf-doc-15",
+      "version": "0.1",
+      "policy": "flf-f1-deny",
+      "label": "security.schema.json",
+      "primaryFunction": "candidate documentation or technical artifact",
+      "provenance": "F.1 manifest",
+      "canonicalReference": "07_PLANTILLAS_Y_MODELOS/Modelos_Datos/FLF_v0_1/schemas/security.schema.json",
+      "custody": "restricted",
+      "sha256": "c788cd7343f2cc68578cade57ba3205fa39993f8d9869ca23929820fbf52f2ff",
+      "lifecycle": "active",
+      "verification": "unverified",
+      "diffusion": "not_authorized",
+      "integration": "candidate"
+    },
+    {
+      "id": "candidate:flf-doc-16",
+      "version": "0.1",
+      "policy": "flf-f1-deny",
+      "label": "view.schema.json",
+      "primaryFunction": "candidate documentation or technical artifact",
+      "provenance": "F.1 manifest",
+      "canonicalReference": "07_PLANTILLAS_Y_MODELOS/Modelos_Datos/FLF_v0_1/schemas/view.schema.json",
+      "custody": "restricted",
+      "sha256": "17f9b06cded0ed32acb0b7ba968d4024c8fc3902a824f64563b78aa07e45ee65",
+      "lifecycle": "active",
+      "verification": "unverified",
+      "diffusion": "not_authorized",
+      "integration": "candidate"
+    },
+    {
+      "id": "candidate:flf-doc-17",
+      "version": "0.1",
+      "policy": "flf-f1-deny",
+      "label": "validate.py",
+      "primaryFunction": "candidate documentation or technical artifact",
+      "provenance": "F.1 manifest",
+      "canonicalReference": "10_REPOSITORIOS_Y_FLUJO_TECNICO/Pruebas_Tecnicas/FLF_v0_1/validate.py",
+      "custody": "restricted",
+      "sha256": "22d0996084ec3f1a21ba7c42c62fe560892d170c2e7be15dd643a74f037c481c",
+      "lifecycle": "active",
+      "verification": "unverified",
+      "diffusion": "not_authorized",
+      "integration": "candidate"
+    },
+    {
+      "id": "candidate:flf-doc-18",
+      "version": "0.1",
+      "policy": "flf-f1-deny",
+      "label": "01_Protocolo_Identidad_Investigador_v0_1.md",
+      "primaryFunction": "candidate documentation or technical artifact",
+      "provenance": "F.1 manifest",
+      "canonicalReference": "03_METODOLOGIA_Y_FLUJO_DE_TRABAJO/Protocolos_Trabajo_Humano_IA/01_Protocolo_Identidad_Investigador_v0_1.md",
+      "custody": "restricted",
+      "sha256": "ba7f5213b334a8d3d07b19f2bc916a9a81f648b91aba11fb0b8f8009876e7622",
+      "lifecycle": "active",
+      "verification": "unverified",
+      "diffusion": "not_authorized",
+      "integration": "candidate"
+    },
+    {
+      "id": "candidate:flf-doc-19",
+      "version": "0.1",
+      "policy": "flf-f1-deny",
+      "label": "02_Plantilla_Expediente_Investigador_v0_1.md",
+      "primaryFunction": "candidate documentation or technical artifact",
+      "provenance": "F.1 manifest",
+      "canonicalReference": "07_PLANTILLAS_Y_MODELOS/Plantillas_Documentos/02_Plantilla_Expediente_Investigador_v0_1.md",
+      "custody": "restricted",
+      "sha256": "eed32a4479f8aa7f09a2f877ebd7559d82783424c9a7cd7f4c7738ec4d80cc95",
+      "lifecycle": "active",
+      "verification": "unverified",
+      "diffusion": "not_authorized",
+      "integration": "candidate"
+    },
+    {
+      "id": "candidate:flf-doc-20",
+      "version": "0.1",
+      "policy": "flf-f1-deny",
+      "label": "03_Guia_Usuario_v0_1.md",
+      "primaryFunction": "candidate documentation or technical artifact",
+      "provenance": "F.1 manifest",
+      "canonicalReference": "21_WIKI_DOCUMENTACION_HUMANA/Guias_Investigador_Transdisciplinario/03_Guia_Usuario_v0_1.md",
+      "custody": "restricted",
+      "sha256": "fff74e171c9ad6238fadd87d88b47712269a94915fffa70140bd86023c118a8d",
+      "lifecycle": "active",
+      "verification": "unverified",
+      "diffusion": "not_authorized",
+      "integration": "candidate"
+    },
+    {
+      "id": "candidate:flf-doc-21",
+      "version": "0.1",
+      "policy": "flf-f1-deny",
+      "label": "04_Prompt_Activacion_v0_1.md",
+      "primaryFunction": "candidate documentation or technical artifact",
+      "provenance": "F.1 manifest",
+      "canonicalReference": "18_DOCUMENTACION_ACTIVA/Prompts_Activacion/04_Prompt_Activacion_v0_1.md",
+      "custody": "restricted",
+      "sha256": "4af96543edccecc5a0066f45e79ad86713282ed29d22c4be7c81ec373b681873",
+      "lifecycle": "active",
+      "verification": "unverified",
+      "diffusion": "not_authorized",
+      "integration": "candidate"
+    }
+  ],
+  "relation": [],
+  "index": [
+    {
+      "id": "candidate:MC-EG-PR",
+      "version": "0.1",
+      "policy": "flf-f1-deny",
+      "label": "Modelos Curriculares para la Educación General en Puerto Rico",
+      "purpose": "candidate navigation of FLF artifacts",
+      "members": [
+        {
+          "id": "candidate:flf-doc-01",
+          "version": "0.1"
+        },
+        {
+          "id": "candidate:flf-doc-02",
+          "version": "0.1"
+        },
+        {
+          "id": "candidate:flf-doc-03",
+          "version": "0.1"
+        },
+        {
+          "id": "candidate:flf-doc-04",
+          "version": "0.1"
+        },
+        {
+          "id": "candidate:flf-doc-05",
+          "version": "0.1"
+        },
+        {
+          "id": "candidate:flf-doc-06",
+          "version": "0.1"
+        },
+        {
+          "id": "candidate:flf-doc-07",
+          "version": "0.1"
+        },
+        {
+          "id": "candidate:flf-doc-08",
+          "version": "0.1"
+        },
+        {
+          "id": "candidate:flf-doc-09",
+          "version": "0.1"
+        },
+        {
+          "id": "candidate:flf-doc-10",
+          "version": "0.1"
+        },
+        {
+          "id": "candidate:flf-doc-11",
+          "version": "0.1"
+        },
+        {
+          "id": "candidate:flf-doc-12",
+          "version": "0.1"
+        },
+        {
+          "id": "candidate:flf-doc-13",
+          "version": "0.1"
+        },
+        {
+          "id": "candidate:flf-doc-14",
+          "version": "0.1"
+        },
+        {
+          "id": "candidate:flf-doc-15",
+          "version": "0.1"
+        },
+        {
+          "id": "candidate:flf-doc-16",
+          "version": "0.1"
+        },
+        {
+          "id": "candidate:flf-doc-17",
+          "version": "0.1"
+        },
+        {
+          "id": "candidate:flf-doc-18",
+          "version": "0.1"
+        },
+        {
+          "id": "candidate:flf-doc-19",
+          "version": "0.1"
+        },
+        {
+          "id": "candidate:flf-doc-20",
+          "version": "0.1"
+        },
+        {
+          "id": "candidate:flf-doc-21",
+          "version": "0.1"
+        }
+      ],
+      "federations": [],
+      "selection": "explicit"
+    }
+  ],
+  "security": [
+    {
+      "id": "flf-f1-deny",
+      "version": "1",
+      "classification": "restricted",
+      "defaultAccess": "deny",
+      "grants": [],
+      "retention": "candidate; no real personal data"
+    }
+  ],
+  "view": []
+}
