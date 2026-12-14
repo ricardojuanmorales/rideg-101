@@ -57,3 +57,14 @@ Se agradecen las observaciones académicas, correcciones documentales y propuest
 
 **Referencia al proyecto original:** [Framework Genérico](https://github.com/ricardojuanmorales/framework-proyecto-generico-ia-1).  
 **Carácter del proyecto:** repositorio público en evolución; primera base documental funcional, no edición crítica definitiva ni inventario exhaustivo de la historia de RIDEG.
+
+### Carril de investigación MC-EG-PR (FLF v0.1 experimental)
+
+El [PR #23](https://github.com/ricardojuanmorales/rideg-101/pull/23) integró 30 archivos de Federación Lógica Fractal v0.1 para el carril **Modelos Curriculares para la Educación General en Puerto Rico**. Es una extensión experimental, no certificación de seguridad ni promoción al canon del Framework maestro.
+
+- [Índices maestros y navegación](00_CONTROL_MAESTRO/Indices_Maestros/README.md).
+- [Estado de situación](00_CONTROL_MAESTRO/Mapas_Repositorio/Estado_Situacion_MC_EG_PR.md).
+- [Metodología de la primera investigación](13_INVESTIGACION_Y_EVIDENCIA/Metodos_Investigacion/Metodologia_Primera_Investigacion_MC_EG_PR.md).
+- [Cierre fuerte y continuidad](18_DOCUMENTACION_ACTIVA/RIDEG_101_Cierres_Sesion/Acta_Cierre_Fuerte_Sesion.md).
+
+Se conserva la historia del corpus del XVII y los instrumentos previos. No se publica el expediente personal.
