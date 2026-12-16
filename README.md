@@ -1,70 +1,115 @@
 # RIDEG 101
-## Memoria histórica viva de la Red Internacional de Estudios Generales
 
-**Estado (15 de noviembre de 2026): primera versión documental funcional del corpus del XVII Simposio, integrada a `main`. Proyecto en desarrollo y evaluación académica continua.**
+**Memoria, investigación y futuro de los Estudios Generales**
 
-RIDEG 101 es un proyecto abierto de **documentación histórica, investigación y organización federada del conocimiento** de la Red Internacional de Estudios Generales (RIDEG). Su propósito es preservar la memoria institucional y hacer posible la investigación longitudinal sobre los Estudios Generales, sus actores, instituciones, producciones intelectuales, currículos, debates y transformaciones pedagógicas.
+![Mapa académico de RIDEG 101](ilustraciones/ecosistema.svg)
 
-Los **simposios** son acontecimientos de una red académica en evolución, pero no abarcan ni sustituyen la identidad propia de autorías, fuentes bibliográficas, conceptos, currículos e investigaciones. La arquitectura aprobada adopta una **federación policéntrica longitudinal**: fuente canónica única, referencias lógicas múltiples, procedencia, estados de validación, conservación de divergencias y protección de la autoría intelectual.
+> Preservar nuestra memoria, comprender nuestro presente y construir colectivamente el futuro de la educación general.
 
-### Qué está disponible
+**Actualización: 16 de diciembre de 2026** · Proyecto abierto en desarrollo académico.
 
-- **XVII Simposio Internacional de Estudios Generales, Arequipa, Perú (2026):** 16 reportes académicos vinculados a contribuciones `CON-XVII-...`, incorporados mediante el [PR #18](https://github.com/ricardojuanmorales/rideg-101/pull/18).
-- **Cinco productos relacionados:** una relatoría de sesión, una entrevista académica, una investigación transversal sobre UPR–INTEC–UNSA, una propuesta de prospectiva para el XVIII Simposio y un reporte de cierre académico.
-- **Inventarios históricos preliminares:** registros y catálogos de simposios anteriores, actas, declaraciones y memorias localizadas. Su existencia en el inventario **no** significa que todos los originales estén publicados o validados.
+## Un espacio para construir conocimiento en comunidad
 
-### Navegar el corpus
+RIDEG 101 es una iniciativa de documentación histórica, investigación y organización del conocimiento sobre la Red Internacional de Estudios Generales (RIDEG). Busca recuperar su trayectoria intelectual, estudiar las transformaciones de la educación general y facilitar el diálogo entre docentes e investigadores de distintas instituciones y disciplinas.
 
-| Contenido | Ruta |
-|---|---|
-| Memorias de las contribuciones del XVII | [Memorias CON-XVII](13_INVESTIGACION_Y_EVIDENCIA/Corpus_Academicos/RIDEG/SIM-XVII_Arequipa_2026/Memorias/) |
-| Relatoría de la sesión XVII-02 | [Síntesis de evidencia](13_INVESTIGACION_Y_EVIDENCIA/Sintesis_Evidencia/RIDEG/SIM-XVII_Arequipa_2026/) |
-| Entrevista académica | [Entrevistas RIDEG](13_INVESTIGACION_Y_EVIDENCIA/Fuentes/Entrevistas_RIDEG/) |
-| Investigación UPR–INTEC–UNSA | [Revisiones e investigaciones](13_INVESTIGACION_Y_EVIDENCIA/Revisiones_Bibliograficas/RIDEG/) |
-| Prospectiva del XVIII | [Prospectiva RIDEG 101](14_COMUNIDAD_TRANSFERENCIA_Y_ESCALAMIENTO/RIDEG_101_Prospectiva/) |
-| Cierre académico del XVII | [Cierres académicos](18_DOCUMENTACION_ACTIVA/Eventos_Simposios/SIM-XVII_Arequipa_2026/Cierres_Academicos/) |
-| Agenda y sesiones documentales | [Expediente operativo del XVII](18_DOCUMENTACION_ACTIVA/Eventos_Simposios/SIM-XVII_Arequipa_2026/) |
-| Historia e inventarios preliminares | [Acopio RIDEG 101](13_INVESTIGACION_Y_EVIDENCIA/RIDEG_101_Acopio/) |
-| Manifiesto y permisos declarados | [Control AHE](18_DOCUMENTACION_ACTIVA/Eventos_Simposios/SIM-XVII_Arequipa_2026/MEMORIAS_EN_REVISION/) |
-| Arquitectura aprobada | [Arquitectura federada policéntrica v1.0](02_ARQUITECTURA_CONCEPTUAL/Arquitecturas_Referencia/2026-11-15_Arquitectura_Federada_Policentrica_Longitudinal_RIDEG101_v1_0.md) |
-| Registro de aprobación | [Decisión institucional documentada](18_DOCUMENTACION_ACTIVA/Registro_Decisiones/2026-11-15_Decision_Arquitectura_Federacion_Policentrica_RIDEG101_v1_0.md) |
+No es únicamente un archivo de simposios: es un espacio para relacionar experiencias, ideas, publicaciones, modelos curriculares y preguntas de investigación. La participación académica no requiere conocimientos de programación ni de GitHub.
 
-### Marco de investigación y organización
+## Portafolio académico
 
-El proyecto conserva la macroestructura del Framework Genérico **00–21 + 99** y organiza los objetos según su función primaria: `01` fundamentos filosóficos; `02` arquitectura conceptual; `05` competencias y perfiles; `08` cursos y currículos; `13` investigación y evidencia; `14` comunidad y transferencia; `17` internacionalización; `18` operación y decisiones; `21` navegación humana; y `99` preservación de ciclos y versiones históricas.
+![Etapas de las seis iniciativas](ilustraciones/seguimiento.svg)
 
-`13` **no** es un contenedor universal de todo el conocimiento, y `99` **no** absorbe automáticamente todo documento antiguo. Las actas, declaraciones, instituciones, autores, referencias y conceptos deben conservar identidades propias y relaciones trazables, incluso cuando se estudian desde los simposios.
+### 1. Modelos curriculares para la educación general en Puerto Rico
 
-La [arquitectura policéntrica aprobada](02_ARQUITECTURA_CONCEPTUAL/Arquitecturas_Referencia/2026-11-15_Arquitectura_Federada_Policentrica_Longitudinal_RIDEG101_v1_0.md) orienta esta organización; su aplicación práctica continuará perfeccionándose con el estudio del corpus.
+**Prioridad de colaboración · Preparación metodológica completada; investigación por iniciar.**
 
-### Estado de validación y límites
+¿Cómo se han configurado los modelos curriculares de educación general en Puerto Rico, cuáles son sus fundamentos y qué posibilidades ofrecen ante los desafíos contemporáneos?
 
-- **Confirmado en `main` (15-11-2026):** los 21 archivos académicos aparecen en sus rutas previstas. Los 21 tamaños coinciden con el manifiesto AHE. Esto **no equivale** a una nueva comprobación independiente del SHA-256 de cada archivo recuperado de GitHub.
-- **Autorización:** el responsable declaró expresamente contar con autorización para difundir los 21 documentos, incluyendo intervenciones de terceros y una entrevista no validada aún por el entrevistado. Las constancias individuales de terceros no se adjuntaron al repositorio ni fueron verificadas independientemente.
-- **Naturaleza académica:** se trata de reportes analíticos preparados por RIDEG 101; **no deben atribuirse sin más como manuscritos oficiales o transcripciones certificadas de los ponentes**. Algunos títulos, citas, transcripciones y referencias requieren cotejo con las fuentes originales. La entrevista conserva expresamente su reserva de validación.
-- **Cobertura:** el conjunto de 16 contribuciones documentadas no representa la totalidad de las ponencias programadas ni certifica la realización de las actividades restantes. Los inventarios históricos de actas y declaraciones siguen siendo preliminares.
-- **Trabajo pendiente:** contraste de fuentes y autorías, enriquecimiento de bibliografías y relaciones entre conceptos, instituciones y currículos; validación documental y metodológica; pruebas continuas de navegación y de enlaces.
+Se propone una investigación documental, histórica, comparativa y transdisciplinaria. El próximo paso es reunir las fuentes iniciales y construir una propuesta compartida. Se invita a aportar documentos, experiencias curriculares y perspectivas críticas.
 
-### Hitos del repositorio
+[Metodología de la primera investigación](13_INVESTIGACION_Y_EVIDENCIA/Metodos_Investigacion/Metodologia_Primera_Investigacion_MC_EG_PR.md) · [Estado de situación](00_CONTROL_MAESTRO/Mapas_Repositorio/Estado_Situacion_MC_EG_PR.md)
 
-- [PR #17](https://github.com/ricardojuanmorales/rideg-101/pull/17): arquitectura federada policéntrica aprobada e integrada.
-- [PR #14](https://github.com/ricardojuanmorales/rideg-101/pull/14): manifiestos, control editorial y registro de Aprobación Humana Expedita (AHE).
-- [PR #18](https://github.com/ricardojuanmorales/rideg-101/pull/18): incorporación de 21 documentos Markdown y archivos de navegación.
+### 2. Memoria histórica de RIDEG
 
-### Participación y correcciones
+**Acopio preliminar.** Recuperación de actas, declaraciones, memorias e información sobre instituciones y simposios. El inventario abarca el horizonte 2010–2026; no constituye una colección exhaustiva ni plenamente validada.
 
-Se agradecen las observaciones académicas, correcciones documentales y propuestas de relaciones verificables. Para corregir una atribución o dato, indicar el documento y, cuando sea posible, la fuente y localización que sustenta el cambio. **No se deben corregir silenciosamente las fuentes originales**; registrar la decisión y la relación con versiones previas.
+Próximo paso propuesto: ampliar y cotejar fuentes. Se invita a compartir publicaciones, testimonios y documentos históricos con su procedencia.
 
-**Referencia al proyecto original:** [Framework Genérico](https://github.com/ricardojuanmorales/framework-proyecto-generico-ia-1).  
-**Carácter del proyecto:** repositorio público en evolución; primera base documental funcional, no edición crítica definitiva ni inventario exhaustivo de la historia de RIDEG.
+[Explorar inventarios históricos](13_INVESTIGACION_Y_EVIDENCIA/RIDEG_101_Acopio/)
 
-### Carril de investigación MC-EG-PR (FLF v0.1 experimental)
+### 3. Memorias del XVII Simposio Internacional
 
-El [PR #23](https://github.com/ricardojuanmorales/rideg-101/pull/23) integró 30 archivos de Federación Lógica Fractal v0.1 para el carril **Modelos Curriculares para la Educación General en Puerto Rico**. Es una extensión experimental, no certificación de seguridad ni promoción al canon del Framework maestro.
+**Corpus integrado; revisión académica pendiente.** Arequipa, Perú, noviembre de 2026. Se han integrado 21 productos: 16 reportes de contribuciones y cinco productos relacionados (relatoría, entrevista, indagación transversal, prospectiva y cierre académico).
 
-- [Índices maestros y navegación](00_CONTROL_MAESTRO/Indices_Maestros/README.md).
-- [Estado de situación](00_CONTROL_MAESTRO/Mapas_Repositorio/Estado_Situacion_MC_EG_PR.md).
-- [Metodología de la primera investigación](13_INVESTIGACION_Y_EVIDENCIA/Metodos_Investigacion/Metodologia_Primera_Investigacion_MC_EG_PR.md).
-- [Cierre fuerte y continuidad](18_DOCUMENTACION_ACTIVA/RIDEG_101_Cierres_Sesion/Acta_Cierre_Fuerte_Sesion.md).
+Próximo paso propuesto: cotejar referencias, autorías y contenidos con fuentes originales. Se invita especialmente a los ponentes a revisar las aportaciones documentadas.
 
-Se conserva la historia del corpus del XVII y los instrumentos previos. No se publica el expediente personal.
+[Memorias](13_INVESTIGACION_Y_EVIDENCIA/Corpus_Academicos/RIDEG/SIM-XVII_Arequipa_2026/Memorias/) · [Relatoría](13_INVESTIGACION_Y_EVIDENCIA/Sintesis_Evidencia/RIDEG/SIM-XVII_Arequipa_2026/) · [Entrevistas](13_INVESTIGACION_Y_EVIDENCIA/Fuentes/Entrevistas_RIDEG/) · [Cierre académico](18_DOCUMENTACION_ACTIVA/Eventos_Simposios/SIM-XVII_Arequipa_2026/Cierres_Academicos/)
+
+### 4. Transdisciplinariedad en los Estudios Generales
+
+**Indagación preliminar documentada.** Aproximación a las aportaciones de la Universidad de Puerto Rico, INTEC y la Universidad Nacional de San Agustín de Arequipa. No implica compromisos institucionales de colaboración.
+
+Próximo paso propuesto: ampliar la comparación epistemológica y bibliográfica con colegas de diversas disciplinas.
+
+[Consultar indagación](13_INVESTIGACION_Y_EVIDENCIA/Revisiones_Bibliograficas/RIDEG/RIDEG101_Transdisciplinariedad_UPR_INTEC_UNSA.md)
+
+### 5. Diálogos y conversatorios académicos
+
+**Experiencia inicial documentada.** Recuperación de espacios de diálogo sobre educación general y sus desafíos. La documentación disponible está sujeta a sus controles de publicación.
+
+Próximo paso propuesto: identificar temas y promover nuevos encuentros entre docentes y estudiantes.
+
+[Consultar registro de conversatorios](18_DOCUMENTACION_ACTIVA/Eventos_Conversatorios/)
+
+### 6. Prospectiva del XVIII Simposio Internacional
+
+**Propuesta temática preliminar.** Reflexión sobre los horizontes intelectuales de los Estudios Generales y sus futuros encuentros. No constituye una convocatoria ni un tema oficial aprobado.
+
+Próximo paso propuesto: discutir la propuesta y recoger aportaciones de la comunidad académica.
+
+[Consultar prospectiva](14_COMUNIDAD_TRANSFERENCIA_Y_ESCALAMIENTO/RIDEG_101_Prospectiva/)
+
+## Seguimiento de los avances
+
+| Iniciativa | Etapa documentada | Próximo hito propuesto |
+|---|---|---|
+| Modelos curriculares PR | Preparación metodológica | Corpus inicial y propuesta |
+| Memoria histórica | Acopio preliminar | Cotejo y ampliación |
+| XVII Simposio | Corpus integrado | Revisión académica |
+| Transdisciplinariedad | Indagación preliminar | Ampliación comparativa |
+| Conversatorios | Registro inicial | Nuevos diálogos |
+| XVIII Simposio | Prospectiva | Discusión temática |
+
+Las etapas describen el estado documental conocido, no porcentajes de avance ni compromisos de ejecución. Los próximos hitos son propuestas abiertas a discusión. Se recomienda actualizar este tablero al documentar un avance relevante.
+
+## Cómo participar
+
+![Formas de colaboración académica](ilustraciones/colaboracion.svg)
+
+Puedes comunicar al equipo responsable, por los canales académicos habituales, la iniciativa que te interesa, el aporte que deseas realizar y las fuentes o experiencias que lo sustentan. No es necesario abrir una cuenta en GitHub. No se presupone afiliación, auspicio ni autorización para publicar materiales aportados.
+
+## Novedades
+
+- **Diciembre de 2026:** metodología y continuidad de la primera investigación sobre modelos curriculares en Puerto Rico integradas ([PR #23](https://github.com/ricardojuanmorales/rideg-101/pull/23) y [PR #24](https://github.com/ricardojuanmorales/rideg-101/pull/24)).
+- **Noviembre de 2026:** integración de 21 productos académicos del XVII Simposio ([PR #18](https://github.com/ricardojuanmorales/rideg-101/pull/18)).
+
+## Documentación y transparencia
+
+Los reportes del XVII son productos analíticos de RIDEG 101, no manuscritos oficiales ni transcripciones certificadas de los ponentes. La entrevista mantiene su reserva de validación; la cobertura no representa todas las ponencias. La autorización de difusión fue declarada por el responsable; las constancias individuales de terceros no fueron verificadas independientemente. Los inventarios siguen siendo preliminares. Las correcciones deben conservar la procedencia y el historial de las fuentes.
+
+La infraestructura de organización del conocimiento es experimental en el carril curricular y no certifica seguridad en producción. No se publica el expediente personal. La incorporación conceptual de REG-PR no implica auspicio ni afiliación.
+
+<details>
+<summary>Fundamentos, navegación y registros de trabajo</summary>
+
+- [Índices maestros](00_CONTROL_MAESTRO/Indices_Maestros/README.md)
+- [Arquitectura aprobada](02_ARQUITECTURA_CONCEPTUAL/Arquitecturas_Referencia/2026-11-15_Arquitectura_Federada_Policentrica_Longitudinal_RIDEG101_v1_0.md)
+- [Decisión documentada](18_DOCUMENTACION_ACTIVA/Registro_Decisiones/2026-11-15_Decision_Arquitectura_Federacion_Policentrica_RIDEG101_v1_0.md)
+- [Agenda y expediente del XVII](18_DOCUMENTACION_ACTIVA/Eventos_Simposios/SIM-XVII_Arequipa_2026/)
+- [Manifiestos y permisos declarados](18_DOCUMENTACION_ACTIVA/Eventos_Simposios/SIM-XVII_Arequipa_2026/MEMORIAS_EN_REVISION/)
+- [Cierre documental y continuidad](18_DOCUMENTACION_ACTIVA/RIDEG_101_Cierres_Sesion/Acta_Cierre_Fuerte_Sesion.md)
+- [Framework Genérico de referencia](https://github.com/ricardojuanmorales/framework-proyecto-generico-ia-1)
+- [README anterior, preservado en el historial](https://github.com/ricardojuanmorales/rideg-101/blob/3f34ed4703c16532fc212fa8359009704fc431a1/README.md)
+
+</details>
+
+**RIDEG 101 · Un patrimonio académico en construcción colectiva.**
